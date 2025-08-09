@@ -1,0 +1,18 @@
+print(("Welcome to Pizza Hut "))
+size = input("which size of pizza do you want? A, B, or C:")
+pepperoni = input("Do you want add pepperoni to your pizza? Y or N:")
+extra_cheese = input("Do you want to add extra cheese to your pizza? Y or N:")
+
+bill = 0
+
+if size == "A":
+    bill += 5
+else:
+    bill += 7
+
+if pepperoni == "Y":
+    bill += 2
+if extra_cheese == "Y":
+    bill += 3
+
+print(f"Your final bill is ${bill}")
